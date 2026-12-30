@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(max-width: 860px)" srcset="assets/hero-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="830" align="top" alt="Hi, I’m Orhan Yarkın. AI-native software engineer in Istanbul."></picture>
+<picture><source media="(max-width: 860px)" srcset="assets/hero-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="830" align="top" alt="Hi, I’m Orhan Yarkın. AI-Native Software Engineer in Istanbul."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/files-dark.svg"><img src="assets/files-light.svg" width="412" align="top" alt="Each agent sees only the files it needs: two agents work side by side, each opens its own two or three files, all others stay closed."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg"><img src="assets/systems-light.svg" width="412" align="top" alt="I like systems that don’t fall over when everyone is counting on them."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/who-does-what-dark.svg"><img src="assets/who-does-what-light.svg" width="412" align="top" alt="Who does what: spec, me. Plan, first the agent, then me. Code, the agent. Tests, first the agent, then me. Review, me."></picture>
@@ -17,4 +17,4 @@
 <a href="mailto:orhanyarkin@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/say-hi-dark.svg"><img src="assets/say-hi-light.svg" width="412" align="top" alt="Say hi: orhanyarkin@gmail.com"></picture></a>
 </p>
 
-I’m an AI-native software engineer in Istanbul. I spent the last 3 years on the backend of a trading app for the BIST and US markets, and I work with coding agents every day. Write to me at [orhanyarkin@gmail.com](mailto:orhanyarkin@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/orhanyarkin).
+I’m an AI-Native Software Engineer in Istanbul. I spent the last 3 years on the backend of a trading app for the BIST and US markets, and I work with coding agents every day. Write to me at [orhanyarkin@gmail.com](mailto:orhanyarkin@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/orhanyarkin).
