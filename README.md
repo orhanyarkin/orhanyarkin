@@ -1,13 +1,13 @@
 <p align="center">
-<picture><source media="(max-width: 860px)" srcset="assets/hero-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="830" align="top" alt="Hi, I’m Orhan Yarkın. Backend engineer in Istanbul. I work with coding agents every day."></picture>
+<picture><source media="(max-width: 860px)" srcset="assets/hero-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="830" align="top" alt="Hi, I’m Orhan Yarkın. AI-native software engineer in Istanbul."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/files-dark.svg"><img src="assets/files-light.svg" width="412" align="top" alt="Each agent sees only the files it needs: two agents work side by side, each opens its own two or three files, all others stay closed."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/systems-dark.svg"><img src="assets/systems-light.svg" width="412" align="top" alt="I like systems that don’t fall over when everyone is counting on them."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/who-does-what-dark.svg"><img src="assets/who-does-what-light.svg" width="412" align="top" alt="Who does what: spec, me. Plan, first the agent, then me. Code, the agent. Tests, first the agent, then me. Review, me."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/review-dark.svg"><img src="assets/review-light.svg" width="412" align="top" alt="I review agent code like a teammate’s pull request. In the drawing, my cursor crosses out one line, puts a better one in its place and approves."></picture>
 <br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/llm-dark.svg"><img src="assets/llm-light.svg" width="273" align="top" alt="What I put around an LLM call: a schema, guardrails and evals. In the drawing, an answer that does not fit is stopped on its way out."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="273" align="top" alt="C# and .NET at work, Go and Java at home. RabbitMQ and Redis at work, Kafka at home."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="273" align="top" alt="I speak Turkish and English."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="273" align="top" alt="What I build with: C#, .NET, Go, Java, RabbitMQ, Redis, Kafka and PostgreSQL."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/testing-dark.svg"><img src="assets/testing-light.svg" width="273" align="top" alt="I test every change before it ships."></picture>
 <picture><source media="(max-width: 860px)" srcset="assets/route-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg"><img src="assets/route-light.svg" width="830" align="top" alt="I studied computer engineering at Ankara University and I am based in Istanbul."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/debugging-dark.svg"><img src="assets/debugging-light.svg" width="412" align="top" alt="I enjoy finding out why something broke."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img src="assets/ai-light.svg" width="412" align="top" alt="I follow AI closely, from new models and tools to how agents are built and evaluated."></picture>
@@ -17,4 +17,4 @@
 <a href="mailto:orhanyarkin@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/say-hi-dark.svg"><img src="assets/say-hi-light.svg" width="412" align="top" alt="Say hi: orhanyarkin@gmail.com"></picture></a>
 </p>
 
-I’m a backend engineer in Istanbul. I spent the last 3 years on the backend of a trading app for the BIST and US markets, and I work with coding agents every day. Write to me at [orhanyarkin@gmail.com](mailto:orhanyarkin@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/orhanyarkin).
+I’m an AI-native software engineer in Istanbul. I spent the last 3 years on the backend of a trading app for the BIST and US markets, and I work with coding agents every day. Write to me at [orhanyarkin@gmail.com](mailto:orhanyarkin@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/orhanyarkin).
